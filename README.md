@@ -21,7 +21,7 @@ Electric vehicle adoption has implications for automotive planning and charging 
 
 ## What the dashboard provides
 
-- A geography selector for **Birmingham, Glasgow City, Leeds, London and Sheffield**.
+- A geography selector for **Birmingham, Glasgow, Leeds, London and Sheffield**.
 - Latest observed BEV stock (**2026 Q2**) and estimated next-quarter stock (**2026 Q3**).
 - Projected quarter-on-quarter change in vehicles and percentage terms.
 - A historical line chart with a separately labelled forecast segment.
