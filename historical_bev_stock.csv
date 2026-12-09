@@ -1,0 +1,336 @@
+ONS Geography,Quarter,BEV_Count
+Birmingham,2009Q4,9
+Birmingham,2010Q1,9
+Birmingham,2010Q2,2
+Birmingham,2010Q3,8
+Birmingham,2010Q4,11
+Birmingham,2011Q1,17
+Birmingham,2011Q2,24
+Birmingham,2011Q3,29
+Birmingham,2011Q4,31
+Birmingham,2012Q1,33
+Birmingham,2012Q2,44
+Birmingham,2012Q3,45
+Birmingham,2012Q4,48
+Birmingham,2013Q1,54
+Birmingham,2013Q2,62
+Birmingham,2013Q3,65
+Birmingham,2013Q4,68
+Birmingham,2014Q1,84
+Birmingham,2014Q2,96
+Birmingham,2014Q3,119
+Birmingham,2014Q4,137
+Birmingham,2015Q1,157
+Birmingham,2015Q2,154
+Birmingham,2015Q3,169
+Birmingham,2015Q4,211
+Birmingham,2016Q1,252
+Birmingham,2016Q2,281
+Birmingham,2016Q3,317
+Birmingham,2016Q4,337
+Birmingham,2017Q1,375
+Birmingham,2017Q2,412
+Birmingham,2017Q3,459
+Birmingham,2017Q4,492
+Birmingham,2018Q1,560
+Birmingham,2018Q2,681
+Birmingham,2018Q3,1033
+Birmingham,2018Q4,1342
+Birmingham,2019Q1,1893
+Birmingham,2019Q2,2200
+Birmingham,2019Q3,3049
+Birmingham,2019Q4,4222
+Birmingham,2020Q1,5304
+Birmingham,2020Q2,6087
+Birmingham,2020Q3,1092
+Birmingham,2020Q4,1187
+Birmingham,2021Q1,1322
+Birmingham,2021Q2,1498
+Birmingham,2021Q3,1685
+Birmingham,2021Q4,1923
+Birmingham,2022Q1,2222
+Birmingham,2022Q2,2511
+Birmingham,2022Q3,2806
+Birmingham,2022Q4,3150
+Birmingham,2023Q1,3509
+Birmingham,2023Q2,4027
+Birmingham,2023Q3,4526
+Birmingham,2023Q4,4842
+Birmingham,2024Q1,5544
+Birmingham,2024Q2,6182
+Birmingham,2024Q3,6876
+Birmingham,2024Q4,7483
+Birmingham,2025Q1,8392
+Birmingham,2025Q2,9159
+Birmingham,2025Q3,9921
+Birmingham,2025Q4,10588
+Birmingham,2026Q1,11427
+Birmingham,2026Q2,12475
+Glasgow City,2009Q4,3
+Glasgow City,2010Q1,3
+Glasgow City,2010Q2,6
+Glasgow City,2010Q3,13
+Glasgow City,2010Q4,14
+Glasgow City,2011Q1,43
+Glasgow City,2011Q2,46
+Glasgow City,2011Q3,50
+Glasgow City,2011Q4,51
+Glasgow City,2012Q1,51
+Glasgow City,2012Q2,54
+Glasgow City,2012Q3,57
+Glasgow City,2012Q4,68
+Glasgow City,2013Q1,67
+Glasgow City,2013Q2,77
+Glasgow City,2013Q3,80
+Glasgow City,2013Q4,76
+Glasgow City,2014Q1,102
+Glasgow City,2014Q2,110
+Glasgow City,2014Q3,115
+Glasgow City,2014Q4,133
+Glasgow City,2015Q1,171
+Glasgow City,2015Q2,177
+Glasgow City,2015Q3,168
+Glasgow City,2015Q4,188
+Glasgow City,2016Q1,171
+Glasgow City,2016Q2,141
+Glasgow City,2016Q3,145
+Glasgow City,2016Q4,152
+Glasgow City,2017Q1,159
+Glasgow City,2017Q2,178
+Glasgow City,2017Q3,191
+Glasgow City,2017Q4,195
+Glasgow City,2018Q1,210
+Glasgow City,2018Q2,235
+Glasgow City,2018Q3,250
+Glasgow City,2018Q4,258
+Glasgow City,2019Q1,268
+Glasgow City,2019Q2,274
+Glasgow City,2019Q3,312
+Glasgow City,2019Q4,344
+Glasgow City,2020Q1,470
+Glasgow City,2020Q2,496
+Glasgow City,2020Q3,725
+Glasgow City,2020Q4,914
+Glasgow City,2021Q1,1285
+Glasgow City,2021Q2,1398
+Glasgow City,2021Q3,1537
+Glasgow City,2021Q4,1828
+Glasgow City,2022Q1,2153
+Glasgow City,2022Q2,2307
+Glasgow City,2022Q3,2555
+Glasgow City,2022Q4,2880
+Glasgow City,2023Q1,3158
+Glasgow City,2023Q2,3433
+Glasgow City,2023Q3,3789
+Glasgow City,2023Q4,4048
+Glasgow City,2024Q1,4352
+Glasgow City,2024Q2,4633
+Glasgow City,2024Q3,4975
+Glasgow City,2024Q4,5475
+Glasgow City,2025Q1,5869
+Glasgow City,2025Q2,6292
+Glasgow City,2025Q3,6799
+Glasgow City,2025Q4,7099
+Glasgow City,2026Q1,7454
+Glasgow City,2026Q2,7870
+Leeds,2009Q4,2
+Leeds,2010Q1,1
+Leeds,2010Q2,2
+Leeds,2010Q3,1
+Leeds,2010Q4,1
+Leeds,2011Q1,3
+Leeds,2011Q2,6
+Leeds,2011Q3,9
+Leeds,2011Q4,13
+Leeds,2012Q1,15
+Leeds,2012Q2,15
+Leeds,2012Q3,15
+Leeds,2012Q4,23
+Leeds,2013Q1,23
+Leeds,2013Q2,28
+Leeds,2013Q3,23
+Leeds,2013Q4,25
+Leeds,2014Q1,33
+Leeds,2014Q2,36
+Leeds,2014Q3,52
+Leeds,2014Q4,59
+Leeds,2015Q1,85
+Leeds,2015Q2,119
+Leeds,2015Q3,168
+Leeds,2015Q4,194
+Leeds,2016Q1,225
+Leeds,2016Q2,268
+Leeds,2016Q3,287
+Leeds,2016Q4,302
+Leeds,2017Q1,335
+Leeds,2017Q2,384
+Leeds,2017Q3,432
+Leeds,2017Q4,484
+Leeds,2018Q1,515
+Leeds,2018Q2,570
+Leeds,2018Q3,650
+Leeds,2018Q4,745
+Leeds,2019Q1,1053
+Leeds,2019Q2,1164
+Leeds,2019Q3,1383
+Leeds,2019Q4,1927
+Leeds,2020Q1,2920
+Leeds,2020Q2,3625
+Leeds,2020Q3,5370
+Leeds,2020Q4,6972
+Leeds,2021Q1,8325
+Leeds,2021Q2,10077
+Leeds,2021Q3,12070
+Leeds,2021Q4,14953
+Leeds,2022Q1,17865
+Leeds,2022Q2,20223
+Leeds,2022Q3,22670
+Leeds,2022Q4,26738
+Leeds,2023Q1,29777
+Leeds,2023Q2,32155
+Leeds,2023Q3,34200
+Leeds,2023Q4,36021
+Leeds,2024Q1,38100
+Leeds,2024Q2,40217
+Leeds,2024Q3,43481
+Leeds,2024Q4,46280
+Leeds,2025Q1,49269
+Leeds,2025Q2,51204
+Leeds,2025Q3,53752
+Leeds,2025Q4,56185
+Leeds,2026Q1,58771
+Leeds,2026Q2,64635
+London,2009Q4,1001
+London,2010Q1,994
+London,2010Q2,986
+London,2010Q3,1005
+London,2010Q4,1017
+London,2011Q1,1040
+London,2011Q2,1026
+London,2011Q3,1030
+London,2011Q4,1012
+London,2012Q1,973
+London,2012Q2,992
+London,2012Q3,970
+London,2012Q4,991
+London,2013Q1,1014
+London,2013Q2,1059
+London,2013Q3,1108
+London,2013Q4,1190
+London,2014Q1,1308
+London,2014Q2,1439
+London,2014Q3,1604
+London,2014Q4,1800
+London,2015Q1,2086
+London,2015Q2,2354
+London,2015Q3,2599
+London,2015Q4,2964
+London,2016Q1,3213
+London,2016Q2,3373
+London,2016Q3,3720
+London,2016Q4,3978
+London,2017Q1,4562
+London,2017Q2,5005
+London,2017Q3,5635
+London,2017Q4,6069
+London,2018Q1,6368
+London,2018Q2,6797
+London,2018Q3,7233
+London,2018Q4,7907
+London,2019Q1,8679
+London,2019Q2,9285
+London,2019Q3,10856
+London,2019Q4,12232
+London,2020Q1,13361
+London,2020Q2,14309
+London,2020Q3,17955
+London,2020Q4,21262
+London,2021Q1,23942
+London,2021Q2,28043
+London,2021Q3,33660
+London,2021Q4,40514
+London,2022Q1,47213
+London,2022Q2,52112
+London,2022Q3,57196
+London,2022Q4,65998
+London,2023Q1,74945
+London,2023Q2,84684
+London,2023Q3,93450
+London,2023Q4,100960
+London,2024Q1,108734
+London,2024Q2,116560
+London,2024Q3,128059
+London,2024Q4,138992
+London,2025Q1,140166
+London,2025Q2,149457
+London,2025Q3,159048
+London,2025Q4,168074
+London,2026Q1,174918
+London,2026Q2,186586
+Sheffield,2009Q4,1
+Sheffield,2010Q1,1
+Sheffield,2010Q2,1
+Sheffield,2010Q3,1
+Sheffield,2010Q4,1
+Sheffield,2011Q1,1
+Sheffield,2011Q2,1
+Sheffield,2011Q3,1
+Sheffield,2011Q4,0
+Sheffield,2012Q1,0
+Sheffield,2012Q2,2
+Sheffield,2012Q3,5
+Sheffield,2012Q4,5
+Sheffield,2013Q1,9
+Sheffield,2013Q2,13
+Sheffield,2013Q3,16
+Sheffield,2013Q4,20
+Sheffield,2014Q1,27
+Sheffield,2014Q2,32
+Sheffield,2014Q3,44
+Sheffield,2014Q4,50
+Sheffield,2015Q1,56
+Sheffield,2015Q2,78
+Sheffield,2015Q3,90
+Sheffield,2015Q4,103
+Sheffield,2016Q1,124
+Sheffield,2016Q2,133
+Sheffield,2016Q3,149
+Sheffield,2016Q4,162
+Sheffield,2017Q1,187
+Sheffield,2017Q2,191
+Sheffield,2017Q3,210
+Sheffield,2017Q4,207
+Sheffield,2018Q1,220
+Sheffield,2018Q2,235
+Sheffield,2018Q3,257
+Sheffield,2018Q4,281
+Sheffield,2019Q1,308
+Sheffield,2019Q2,340
+Sheffield,2019Q3,417
+Sheffield,2019Q4,497
+Sheffield,2020Q1,604
+Sheffield,2020Q2,711
+Sheffield,2020Q3,956
+Sheffield,2020Q4,1102
+Sheffield,2021Q1,1199
+Sheffield,2021Q2,1370
+Sheffield,2021Q3,1540
+Sheffield,2021Q4,1754
+Sheffield,2022Q1,2039
+Sheffield,2022Q2,2215
+Sheffield,2022Q3,2388
+Sheffield,2022Q4,2697
+Sheffield,2023Q1,3031
+Sheffield,2023Q2,3410
+Sheffield,2023Q3,3804
+Sheffield,2023Q4,4060
+Sheffield,2024Q1,4431
+Sheffield,2024Q2,4793
+Sheffield,2024Q3,5301
+Sheffield,2024Q4,5706
+Sheffield,2025Q1,6272
+Sheffield,2025Q2,6808
+Sheffield,2025Q3,7425
+Sheffield,2025Q4,7915
+Sheffield,2026Q1,8679
+Sheffield,2026Q2,9451
